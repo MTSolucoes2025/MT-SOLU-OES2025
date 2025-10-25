@@ -1,0 +1,94 @@
+body{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif
+    margin: 0;
+    padding: 0;
+    background-color:#235663;
+    color: #ffffff;
+}
+
+header {
+    background-color: #024d5f;
+    color: rgb(255, 255, 255);
+    padding: 20px 40px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(255, 255, 255, 0.2); 
+}
+
+header h1{
+    margin: 0;
+    font-size: 2.5em;
+}
+
+nav ul li {
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+    margin: 15px;
+}
+
+nav a {
+    text-decoration: none; 
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    font-size: 1.1em;
+    transition: color 0.3s; 
+}
+
+nav a:hover {
+       color: #173d34; 
+}
+    
+main{
+    max-width: 1920px;
+    max-height: 1080;
+    margin: 100px;
+    padding: 20px;
+}
+
+
+
+h2 {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif
+    color: #ffffff; 
+    border-bottom: 2px solid #ffffff; 
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+ h3{
+     border-bottom: 2px solid #ffffff; 
+    padding-bottom: 10px;
+    margin-top: 0;
+ }
+
+p1{
+      border-bottom: 2px solid #ffffff; 
+    padding-bottom: 10px;
+    margin-top: 0;
+ }
+
+footer {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif
+    text-align: center;
+    padding: 20px;
+    background-color: #024d5f;
+    color: #ccc;
+}
+
+.galeria-fotos-tecnicos{
+    width: 300px;
+    
+}
+
+
+
+.galeria-Reparos{
+    width: 300px;
+
+}
+
+.galeria-fedback{
+width: 100%;
+
+}
+
+  
